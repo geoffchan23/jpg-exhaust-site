@@ -499,3 +499,25 @@ button {
 .Home .Footer .copyright p {
   font-size: 1em !important;
 }
+.Home .info-message {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.Home .info-message .holiday-hours {
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 1.4;
+}
+@media (max-width: 600px) {
+  .Home .info-message {
+    padding: 10px 40px 10px 12px;
+  }
+  .Home .info-message .holiday-hours {
+    font-size: 12px;
+  }
+  .Home .info-message .close {
+    right: 4px;
+    font-size: 28px;
+    width: 30px;
+  }
+}

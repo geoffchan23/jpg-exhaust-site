@@ -105,15 +105,8 @@ class Home extends React.Component {
         {
           !this.state.infoMessageClosed && new Date() < new Date(2027, 0, 4) && (
             <div className='info-message' style={{ backgroundColor: '#ef820d', fontWeight: 'bold' }}>
-              🎄 Holiday Hours
-              <div style={{ fontSize: '0.75em', fontWeight: 'normal', marginTop: '10px', lineHeight: 1.5 }}>
-                Dec 23: Open until noon<br />
-                Dec 24 – 28: Closed<br />
-                Dec 29 – 30: Open by appointment only<br />
-                Dec 31: Open until noon, by appointment only<br />
-                Jan 1 – 3: Closed<br />
-                Jan 4: Back to regular hours<br />
-                Call <a href="tel:905-339-0317" style={{ textDecoration: 'underline', opacity: 1 }}>905-339-0317</a> to book an appointment.
+              <div className='holiday-hours'>
+                <strong>🎄 Holiday Hours:</strong> Dec 23 open till noon · Dec 24–28 closed · Dec 29–30 by appt. only · Dec 31 till noon, by appt. only · Jan 1–3 closed · Back to regular hours Jan 4. Call <a href="tel:905-339-0317" style={{ textDecoration: 'underline', opacity: 1 }}>905-339-0317</a> to book.
               </div>
               <button className='close' onClick={this.closeInfoMessage}>
                 <MdClose />
